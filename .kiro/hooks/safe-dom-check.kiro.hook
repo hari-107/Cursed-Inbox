@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Safe DOM check",
+  "description": "When app.js is saved, check that message data never reaches innerHTML and storage access stays wrapped in try/catch.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["app.js"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "app.js was just edited. Review only the changed code against .kiro/steering/tech.md. Flag any use of innerHTML, outerHTML or insertAdjacentHTML with message data, any localStorage access outside try/catch, and any new animation that is not disabled under prefers-reduced-motion. Report findings briefly; do not rewrite unrelated code."
+  }
+}

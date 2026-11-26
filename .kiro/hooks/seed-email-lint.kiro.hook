@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Seed email tone check",
+  "description": "When seed emails change, check they follow the product tone and use only .example addresses.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["app.js"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "If the SEED array in app.js changed, check each new or edited email against .kiro/steering/product.md: it has id, from, addr, ageHours, subject and body; the address ends in .example; no real company or person is named; the tone is funny-creepy, not gory, and turns sinister in the last line. If SEED did not change, reply 'No seed changes.'"
+  }
+}

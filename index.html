@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cursed Inbox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <h1 class="title">Cursed Inbox</h1>
+      <div class="haunt">
+        <div class="haunt-label"><span id="mood">The house is quiet</span><span id="hauntPct">0%</span></div>
+        <div class="meter" aria-hidden="true"><i></i></div>
+      </div>
+      <button class="live" id="live" hidden title="Sync with Gmail now"><span class="dot"></span><span id="liveText">Summoning…</span></button>
+      <div class="clock" id="clock">Night 1 · 00:00</div>
+    </header>
+
+    <nav class="side" aria-label="Folders">
+      <button class="folder active" data-view="inbox">✉ Inbox <span class="count" id="countInbox">0</span></button>
+      <button class="folder" data-view="graveyard">✝ Graveyard <span class="count" id="countGrave">0</span></button>
+
+      <div class="rituals">
+        <h2>Rituals</h2>
+        <button id="tCandle" aria-pressed="true">🕯 Candle</button>
+        <button id="tSound" aria-pressed="false">♥ Heartbeat</button>
+        <button id="tVoice" aria-pressed="false">☊ Spoken whispers</button>
+        <button id="hasten">⏩ Let a day pass</button>
+        <button id="reset">↺ Cleanse the house</button>
+      </div>
+      <p class="hint">Move the candle to read.<br><kbd>L</kbd> toggles the light.<br><kbd>↑</kbd><kbd>↓</kbd> walk the halls.<br><kbd>Ctrl</kbd>+<kbd>Enter</kbd> sends.</p>
+    </nav>
+
+    <section class="list" id="list" role="listbox" aria-label="Messages"></section>
+    <main class="reader" id="reader"></main>
+  </div>
+
+  <div class="candle" id="candle" aria-hidden="true"></div>
+  <div id="whispers" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="gate" id="gate">
+    <div class="gate-card">
+      <p class="gate-kicker">Somewhere, someone</p>
+      <p class="gate-num">is waiting</p>
+      <p class="gate-kicker">for you to write back.</p>
+      <div class="gate-actions">
+        <button id="enterGmail" class="primary">Haunt my Gmail</button>
+        <button id="enterDemo">Enter the demo house</button>
+      </div>
+      <label class="gate-sound"><input type="checkbox" id="gateSound" checked> Heartbeat sound</label>
+      <p class="gate-note" id="gateNote" aria-live="polite"></p>
+      <p class="gate-fine">Gmail mode reads your inbox in this browser only. Nothing is sent to a server.
+        Replies are saved as Gmail drafts and never sent for you.</p>
+    </div>
+  </div>
+
+  <script src="https://accounts.google.com/gsi/client" async></script>
+  <script src="config.js"></script>
+  <script src="gmail.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# Tasks: Cursed Inbox
+
+- [x] 1. Layout shell and dark theme (header, folders, list, reader) — _Req 5.4_
+- [x] 2. Seed 12 emails across ages 1h–520h — _Req 1_
+- [x] 3. Time loop, decay formula, risen detection — _Req 1.1, 1.3, 1.4_
+- [x] 4. Catch-up on time spent away via `savedAt` — _Req 1.2_
+- [x] 5. CSS decay: filters, tilt, drips, cracks, dead twitch — _Req 2.1_
+- [x] 6. Deterministic text corruption — _Req 2.2_
+- [x] 7. Haunt meter, mood label, vignette, title glitch — _Req 2.3_
+- [x] 8. Candle overlay with flicker and shrinking radius — _Req 2.4_
+- [x] 9. Whispers near the source row — _Req 2.5_
+- [x] 10. Reply form, empty-reply shake, burn particles to Graveyard — _Req 3.1, 3.2_
+- [x] 11. Graveyard tombstone grid and epitaph view — _Req 3.3_
+- [x] 12. Generated drone + heartbeat tied to haunt — _Req 4.1_
+- [x] 13. Spoken whispers, rate-limited — _Req 4.2_
+- [x] 14. Storage try/catch, keyboard shortcuts, reduced motion — _Req 5.1–5.3_
+- [x] 15. "Let a day pass" and two-click "Cleanse the house" rituals
+- [x] 18. Gmail OAuth in the browser (Google Identity Services token client, readonly + compose) — _Req 6.1_
+- [x] 19. Detect threads waiting on you; age from first unanswered message — _Req 6.2_
+- [x] 20. Live sync every 20 s with historyId cache; arrive / rest / return animations — _Req 6.3_
+- [x] 21. Replies saved as threaded Gmail drafts, header-injection safe — _Req 6.4_
+- [x] 22. Disconnect revokes the token; local static server for OAuth origins — _Req 6.5_
+- [ ] 16. Browser test pass: Chrome, Firefox, Safari, phone width, real Gmail account
+- [ ] 17. Record 3-minute demo video (see `DEMO.md`)
